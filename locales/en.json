@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "available": "Available · Bordeaux & remote",
+    "title1": "Full Stack",
+    "title2": "Developer",
+    "subtitle1": "Symfony · PHP · JavaScript",
+    "subtitle2": "4 years of experience in web agencies on production web projects.",
+    "cta": "Contact me →",
+    "projects": "See my projects",
+    "download": "↓ Download CV"
+  },
+  "about": {
+    "label": "About",
+    "title1": "Who",
+    "title2": "am I",
+    "p1": "Passionate full stack developer, I built my experience over 4 years in web agencies. My main playground? Symfony for the backend, with a real appetite for modern front-end (Vue, React, Angular).",
+    "p2": "Holder of an Expert in Software Development (RNCP Level 7 — Master's equivalent), I'm comfortable with complex business logic, API Platform design, or SQL optimization.",
+    "p3": "When I'm not coding, I collect houseplants and plan my next van trip 🌿",
+    "stats": {
+      "experience": "years of experience",
+      "projects": "projects delivered",
+      "english": "English",
+      "opquast": "Opquast /1000"
+    }
+  },
+  "skills": {
+    "label": "Skills",
+    "title1": "My",
+    "title2": "stack",
+    "languages": "Languages",
+    "frameworks": "Frameworks",
+    "ui": "UI",
+    "tools": "Tools"
+  },
+  "projects": {
+    "label": "Projects",
+    "title1": "What I've",
+    "title2": "built",
+    "github": "View on GitHub →",
+    "symfonyDocker": {
+      "title": "Symfony Docker Template",
+      "description": "Personal Symfony 8 + FrankenPHP + PostgreSQL ready-to-use template, with CI/CD, PHPStan, GrumPHP and PHP CS Fixer preconfigured."
+    },
+    "saas": {
+      "title": "Medical Data Management SaaS",
+      "description": "Symfony 6 + API Platform architecture for a B2B/B2C SaaS. Advanced filtering, pagination, multi-step forms, Symfony 4→6 migration."
+    },
+    "crm": {
+      "title": "Real Estate Management CRM",
+      "description": "Dynamic and reactive interfaces, reusable component design system, Vuex state management and REST API integration."
+    },
+    "training": {
+      "title": "Corporate Training CRM",
+      "description": "Business feature development, complex forms with dynamic field interactions via Stimulus."
+    },
+    "nepal": {
+      "title": "Nepal Foundation Website",
+      "description": "React components (document upload, i18n), dynamic navigation menu, overall design improvement."
+    }
+  }
+}

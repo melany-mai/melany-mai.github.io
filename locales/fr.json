@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experience": "Expériences",
+    "contact": "Contact"
+  },
+  "hero": {
+    "available": "Disponible · Bordeaux & remote",
+    "title1": "Développeuse",
+    "title2": "Full Stack",
+    "subtitle1": "Symfony · PHP · JavaScript",
+    "subtitle2": "4 ans d'expérience en agences web sur des projets web en production.",
+    "cta": "Me contacter →",
+    "projects": "Voir mes projets",
+    "download": "↓ Télécharger le CV"
+  },
+  "about": {
+    "label": "À propos",
+    "title1": "Qui",
+    "title2": "suis-je",
+    "p1": "Développeuse full stack passionnée, j'ai forgé mon expérience pendant 4 ans au sein d'agences web. Mon terrain de jeu principal ? Symfony pour le backend, avec une vraie appétence pour le front-end moderne (Vue, React, Angular).",
+    "p2": "Titulaire d'un Expert en Développement Logiciel (RNCP Niveau 7 — Bac+5), je suis à l'aise sur de la logique métier complexe, la conception d'API Platform ou l'optimisation SQL.",
+    "p3": "Quand je ne code pas, je collectionne les plantes d'intérieur et je planifie mon prochain voyage en van 🌿",
+    "stats": {
+      "experience": "ans d'expérience",
+      "projects": "projets livrés",
+      "english": "Anglais",
+      "opquast": "Opquast /1000"
+    }
+  },
+  "skills": {
+    "label": "Compétences",
+    "title1": "Ma",
+    "title2": "stack",
+    "languages": "Langages",
+    "frameworks": "Frameworks",
+    "ui": "UI",
+    "tools": "Outils"
+  },
+  "projects": {
+    "label": "Projets",
+    "title1": "Ce que j'ai",
+    "title2": "construit",
+    "github": "Voir sur GitHub →",
+    "symfonyDocker": {
+      "title": "Symfony Docker Template",
+      "description": "Template personnel Symfony 8 + FrankenPHP + PostgreSQL prêt à l'emploi, avec CI/CD, PHPStan, GrumPHP et PHP CS Fixer préconfigurés."
+    },
+    "saas": {
+      "title": "SaaS gestion de données médicales",
+      "description": "Architecture Symfony 6 + API Platform pour un SaaS B2B/B2C. Filtrage avancé, pagination, formulaires multi-étapes, migration Symfony 4→6."
+    },
+    "crm": {
+      "title": "CRM gestion immobilière",
+      "description": "Interfaces dynamiques et réactives, design system de composants réutilisables, gestion d'état Vuex et intégration d'API REST."
+    },
+    "training": {
+      "title": "CRM formations entreprises",
+      "description": "Développement de fonctionnalités métier, formulaires complexes avec interactions dynamiques entre champs via Stimulus."
+    },
+    "nepal": {
+      "title": "Site vitrine fondation Népal",
+      "description": "Composants React (upload de documents, i18n), menu de navigation dynamique, amélioration du design global."
+    }
+  }
+}
